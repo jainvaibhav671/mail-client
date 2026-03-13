@@ -1,0 +1,30 @@
+{
+  "$schema": "./node_modules/oxlint/configuration_schema.json",
+  "plugins": ["nextjs", "react", "jsx-a11y"],
+  "categories": {
+    "correctness": "error",
+    "suspicious": "error",
+    "style": "error"
+  },
+  "rules": {
+    "capitalized-comments": "off",
+    "new-cap": "off",
+    "sort-keys": "off",
+    "sort-imports": "off",
+    "react-in-jsx-scope": "off",
+    "jsx-max-depth": "off"
+  },
+  "settings": {
+    "react": {
+      "version": "19"
+    }
+  },
+  "env": {
+    "builtin": true,
+    "browser": true,
+    "node": true,
+    "es2022": true
+  },
+  "globals": {},
+  "ignorePatterns": [".next/**", "node_modules/**", "dist/**", "build/**"]
+}
