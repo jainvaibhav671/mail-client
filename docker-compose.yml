@@ -1,0 +1,25 @@
+services:
+  postgres:
+    image: postgres:18
+    container_name: mc-postgres
+    # restart: unless-stopped
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: postgres
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql
+
+  pgadmin:
+    image: dpage/pgadmin4:latest
+    container_name: mc-pgadmin
+    environment:
+      PGADMIN_DEFAULT_EMAIL: dd@dd.com
+      PGADMIN_DEFAULT_PASSWORD: dd
+    ports:
+      - "5050:80"
+
+volumes:
+  pgdata:
