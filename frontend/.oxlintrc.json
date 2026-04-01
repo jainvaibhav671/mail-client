@@ -12,7 +12,9 @@
     "sort-keys": "off",
     "sort-imports": "off",
     "react-in-jsx-scope": "off",
-    "jsx-max-depth": "off"
+    "jsx-max-depth": "off",
+    "no-magic-numbers": "off",
+    "no-ternary": "off"
   },
   "settings": {
     "react": {
