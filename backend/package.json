@@ -1,0 +1,24 @@
+{
+  "name": "backend",
+  "scripts": {
+    "dev": "bun run --hot src/index.ts",
+    "db:push": "drizzle-kit push",
+    "db:generate": "drizzle-kit generate",
+    "db:migrate": "drizzle-kit migrate",
+    "db:pull": "drizzle-kit pull"
+  },
+  "dependencies": {
+    "@hono/oauth-providers": "^0.8.5",
+    "@hono/oidc-auth": "^1.7.0",
+    "@hono/zod-validator": "^0.7.3",
+    "drizzle-orm": "^0.44.6",
+    "hono": "^4.9.9",
+    "pg": "^8.16.3",
+    "zod": "^4.1.11"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "@types/pg": "^8.15.5",
+    "drizzle-kit": "^0.31.5"
+  }
+}
